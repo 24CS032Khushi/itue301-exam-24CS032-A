@@ -13,7 +13,7 @@
 
 ---
 
-## 🎯 Task-by-Task Implementation Summary (20 / 20 Marks)
+## 🎯 Task-by-Task Implementation Summary 
 
 ### Task 1: React Component Architecture (4 Marks)
 - **Reusable Components** (`frontend/src/components/`):
